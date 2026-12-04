@@ -1,0 +1,27 @@
+name: Cask syntax
+
+on:
+  pull_request:
+  push:
+    branches: [main]
+
+permissions:
+  contents: read
+
+jobs:
+  syntax:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683 # v4.2.2
+        with:
+          persist-credentials: false
+      - name: Install Ruby
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y ruby
+      - name: Check cask syntax
+        shell: bash
+        run: |
+          for cask in Casks/*.rb; do
+            ruby -c -- "$cask"
+          done
