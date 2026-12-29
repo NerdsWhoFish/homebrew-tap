@@ -2,25 +2,25 @@
 cask "reviewrabbit" do
   binary "reviewrabbit", target: "reviewhatch"
 
-  version "2.5.0"
+  version "2.6.0"
 
   on_macos do
     on_arm do
-      sha256 "5aa38741acfe109a4448330c0282cc3c6809d12f821cc67ce759712de734d4a0"
+      sha256 "98d98db536fcbc356604eaa237b20f06be8774ea4c356677b82806f92e562059"
       url "https://github.com/NerdsWhoFish/ReviewRabbit/releases/download/v#{version}/reviewrabbit_#{version}_darwin_arm64.tar.gz"
     end
     on_intel do
-      sha256 "ede1e01541560c43a393f6a1a71d398abee54fa8d6c983011ffcce7dcf2980ad"
+      sha256 "abaa3fc24906ef85a189460e48b749cccedd5933bc5b6289a36896e2336456e1"
       url "https://github.com/NerdsWhoFish/ReviewRabbit/releases/download/v#{version}/reviewrabbit_#{version}_darwin_amd64.tar.gz"
     end
   end
   on_linux do
     on_arm do
-      sha256 "e6f9e83556da5eb28a3d3cee56b0928bcaeb453bcfb221c934f60cb612e2d5d1"
+      sha256 "631513e86102daf65a577d4737be697e6070e95349e63e1880439f4bc94102e1"
       url "https://github.com/NerdsWhoFish/ReviewRabbit/releases/download/v#{version}/reviewrabbit_#{version}_linux_arm64.tar.gz"
     end
     on_intel do
-      sha256 "17586db078ba4d1aed08f7fd2f71ccb1d0ff155b647a85ba6cc30b433878e203"
+      sha256 "08b27284e2af797e40bea08c6b9507835716df69a1727c4096db46452252983a"
       url "https://github.com/NerdsWhoFish/ReviewRabbit/releases/download/v#{version}/reviewrabbit_#{version}_linux_amd64.tar.gz"
     end
   end
